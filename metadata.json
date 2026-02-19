@@ -1,0 +1,7 @@
+{
+  "name": "VETRA - Modern Veterinary Care",
+  "description": "A premium, emotionally inviting veterinary clinic website designed with the elegant Cosmos aesthetic. Features a full-width hero, manifest scrolling sections, and a Gemini-powered pet care assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
